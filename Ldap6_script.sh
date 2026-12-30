@@ -1506,4 +1506,3 @@ log_action "INFO" "Started Cluster LDAP Administration Console"
 check_dependencies
 initial_entry_menu
 main_menu
-__CLUSTER_LDAP_SCRIPT__

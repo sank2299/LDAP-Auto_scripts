@@ -1,7 +1,3 @@
-mkdir -p /usr/local/sbin /var/log
-rm -f /usr/local/sbin/cluster_ldap_admin.sh
-
-cat << '__CLUSTER_LDAP_SCRIPT__' > /usr/local/sbin/cluster_ldap_admin.sh
 #!/usr/bin/env bash
 # ==============================================================================
 # Cluster LDAP Administration Console (389 Directory Server + SSSD + LDAP Sudo)
@@ -1700,4 +1696,3 @@ log_action "INFO" "Started Cluster LDAP Administration Console"
 check_dependencies
 initial_entry_menu
 main_menu
-__CLUSTER_LDAP_SCRIPT__
